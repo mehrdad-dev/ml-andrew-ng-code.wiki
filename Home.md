@@ -1,1 +1,13 @@
-Welcome to the ml-andrew-ng-code wiki!
+<div dir=rtl align="right">
+
+به ویکی ریپو خوش آمدید!
+
+فهرست مطالب ویکی:
+- [مشارکت]()
+
+
+
+
+
+
+</div>
